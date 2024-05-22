@@ -1,0 +1,23 @@
+Python Virtual Environments
+
+
+
+source PitEnv/bin/activate
+
+
+
+
+
+ ****** Activate ******
+source venv/bin/activate
+
+
+
+
+
+
+
+
+Monitor GPU usage in Linux
+
+watch -d -n 0.5 nvidia-smi
