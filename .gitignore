@@ -127,6 +127,7 @@ celerybeat.pid
 env/
 venv/
 ENV/
+PitEnv/
 env.bak/
 venv.bak/
 
